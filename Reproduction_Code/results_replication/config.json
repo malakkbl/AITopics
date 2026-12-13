@@ -1,0 +1,25 @@
+{
+  "dataset": "mnist",
+  "hidden": [
+    600,
+    600
+  ],
+  "lr": 0.001,
+  "batch": 20,
+  "T": 20,
+  "beta": 0.1,
+  "sigma0s": [
+    1,
+    100
+  ],
+  "epochs": 10,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "clip": 0.01,
+  "n_val": 10000,
+  "eval_every": 250,
+  "align_every": 500
+}

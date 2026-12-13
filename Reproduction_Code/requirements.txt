@@ -1,0 +1,16 @@
+# Tested with Python 3.11 (conda), macOS arm64, CPU. See README.md.
+# Install with:  pip install -r requirements.txt   (inside the activated conda env)
+
+# --- numerics / data / plots ---
+numpy==2.4.6
+pandas==3.1.2
+matplotlib==3.11.2
+scikit-learn==1.9.1     # used only for the offline 8x8 "digits" quick test
+
+# --- deep learning ---
+torch==2.15.0
+torchvision==0.29.2     # downloads MNIST on first run
+
+# --- notebooks ---
+jupyterlab==4.6.7
+ipykernel==7.4.0
