@@ -1,0 +1,1 @@
+{"iter": [0], "train_err": [90.56], "val_err": [90.63], "align_iter": [], "align_global": [], "align_layers": [], "test_err": 7.0, "final_val_err": 7.54, "seconds": 3.265399932861328}
