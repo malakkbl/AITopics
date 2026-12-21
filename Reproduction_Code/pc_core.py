@@ -337,7 +337,7 @@ def load_data(name="mnist", n_val=10_000, clip=0.01, seed=0, device="cpu", root=
 # =========================================================================
 def train(method: str, data: Data, sizes, seed=0, epochs=1, batch=20, lr=1e-3,
           pc_cfg: PCConfig | None = None, eval_every=500, align_every=0,
-          probe_size=200, device="cpu", verbose=True):
+          probe_size=200, device="cpu", verbose=True, epoch_callback=None):
     """
     method = "bp" or "pc".
     Both use Adam (lr 1e-3, batch 20, as in the paper) on the gradients
@@ -396,6 +396,8 @@ def train(method: str, data: Data, sizes, seed=0, epochs=1, batch=20, lr=1e-3,
                 evaluate(it)
             if method == "pc" and align_every and it % align_every == 0:
                 align(it)
+        if epoch_callback is not None:
+            epoch_callback(net, ep + 1, it)   # optional hook (used by the follow-up experiments)
         if verbose:
             print(f"  [{method}{'' if method == 'bp' else f' S0={pc_cfg.sigma0:g}'} seed {seed}] "
                   f"epoch {ep + 1}/{epochs}: train {log['train_err'][-1]:.2f}%  "
