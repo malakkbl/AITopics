@@ -4,7 +4,8 @@
 |---|---|
 | `pc_core.py` | The implementation (network, BP, PC inference and learning, data loading, training loop). Both notebooks import it, so **keep it in the same folder as the notebooks**. |
 | `01_replication_WB2017.ipynb` | Replicates the paper's Fig. 5 (toy network) and Fig. 6 (MNIST), plus correctness checks. |
-| `02_beyond_the_paper.ipynb` | Two extra experiments: depth / inference steps, and noisy error neurons. |
+| `02_beyond_the_paper.ipynb` | Two extra experiments: (A) depth and inference budget, (B) noisy error neurons. |
+| `followup_experiments.py` | Script for the follow-up experiments (E1–E3) shown in notebook 01. Run `python followup_experiments.py` from this folder; results go to `results_replication/followup/` (existing results are never overwritten). |
 | `requirements.txt` | Python packages (pinned to the versions this was tested with). |
 
 ## 1. Create the environment (conda)
